@@ -653,38 +653,28 @@ const Home = () => {
             вантажиться 1-2 хвилини через те, що безкоштовний і сервери
             розташовані в Америці):
           </p>
-          <Button
-            label={
-              <span className="flex items-center gap-2">
-                Наш 4 клас
-                <FiExternalLink className="text-3xl" />
-              </span>
-            }
-            actionOnClick={() =>
-              window.open(
-                'https://lysenko-blog.onrender.com/post/school-2-grade-4-a',
-                '_blank',
-              )
-            }
-          />
+          <a
+            href="https://lysenko-blog.onrender.com/post/school-2-grade-4"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 p-3 my-3 cursor-pointer bg-gray-400 hover:bg-gray-500 hover:text-white font-bold rounded-[10px] shadow-[5px_5px_5px_5px_rgba(0,0,0,0.4)] hover:shadow-[5px_3px_3px_3px_rgba(0,0,0,0.5)] ease-in-out duration-300"
+          >
+            Наш 4 клас
+            <FiExternalLink className="text-3xl" />
+          </a>
           <p>
             Ось фото деяких (вже дорослих) одногрупників, яких я не занйшов
             соціальних мережах:
           </p>
-          <Button
-            label={
-              <span className="flex items-center gap-2">
-                Переглянути фото
-                <HiOutlinePhotograph className="text-3xl" />
-              </span>
-            }
-            actionOnClick={() =>
-              window.open(
-                'https://photos.app.goo.gl/H3kwVZiTDuQkMzUW8',
-                '_blank',
-              )
-            }
-          />
+          <a
+            href="https://photos.app.goo.gl/H3kwVZiTDuQkMzUW8"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-2 p-3 my-3 cursor-pointer bg-gray-400 hover:bg-gray-500 hover:text-white font-bold rounded-[10px] shadow-[5px_5px_5px_5px_rgba(0,0,0,0.4)] hover:shadow-[5px_3px_3px_3px_rgba(0,0,0,0.5)] ease-in-out duration-300"
+          >
+            Переглянути фото
+            <HiOutlinePhotograph className="text-3xl" />
+          </a>
         </article>
       </Block>
     </section>
