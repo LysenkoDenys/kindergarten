@@ -654,7 +654,7 @@ const Home = () => {
             розташовані в Америці):
           </p>
           <a
-            href="https://lysenko-blog.onrender.com/post/school-2-grade-4"
+            href="https://lysenko-blog.onrender.com/post/school-2-grade-4-a"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 p-3 my-3 cursor-pointer bg-gray-400 hover:bg-gray-500 hover:text-white font-bold rounded-[10px] shadow-[5px_5px_5px_5px_rgba(0,0,0,0.4)] hover:shadow-[5px_3px_3px_3px_rgba(0,0,0,0.5)] ease-in-out duration-300"
